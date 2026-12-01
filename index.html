@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MI NEGOCIO | Nezahualcóyotl</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:'Segoe UI',Arial}
+body{background:#fff;color:#1a1a1a}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;background:white;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;box-shadow:0 2px 10px #00000010;z-index:10}
+.logo{font-weight:900;font-size:20px} .logo span{color:#e63946}
+nav a{margin-left:15px;font-weight:600;font-size:14px}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200');background-size:cover;background-position:center;color:white;padding:80px 20px;text-align:center}
+.hero h1{font-size:38px;line-height:1.1}
+.hero p{margin:15px 0 25px;font-size:17px;opacity:.9}
+.btn{display:inline-block;background:#e63946;color:white;padding:14px 28px;border-radius:30px;font-weight:bold}
+.btn2{background:white;color:#111}
+.section{padding:50px 20px;max-width:1000px;margin:auto}
+.section h2{text-align:center;font-size:28px;margin-bottom:8px}
+.sub{text-align:center;color:#666;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{border:1px solid #eee;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px #00000008}
+.card img{width:100%;height:180px;object-fit:cover}
+.card div{padding:18px}
+.card h3{margin-bottom:8px}
+.precio{color:#e63946;font-weight:900;font-size:20px;margin-top:10px}
+.nosotros{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.nosotros img{width:100%;border-radius:18px;height:300px;object-fit:cover}
+@media(max-width:700px){.nosotros{grid-template-columns:1fr} nav{display:none} .hero h1{font-size:30px}}
+.testi{background:#f8f8f8;border-radius:15px;padding:20px}
+.contacto{background:#111;color:white;border-radius:20px;padding:30px;text-align:center}
+input,textarea{width:100%;padding:13px;margin:8px 0;border-radius:10px;border:1px solid #ddd}
+footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
+.whats{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 5px 15px #00000030;z-index:20}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">MI <span>NEGOCIO</span></div>
+  <nav><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+</header>
+
+<section class="hero" id="inicio">
+  <p style="letter-spacing:2px;font-weight:bold;color:#ffcc00">★ ★ ★ ★ ★ 5.0 | +500 CLIENTES FELICES</p>
+  <h1>Calidad que se nota.<br>Atención que se siente.</h1>
+  <p>Somos el negocio favorito de Nezahualcóyotl. Ven y compruébalo.</p>
+  <a class="btn" href="#servicios">Ver Servicios →</a>
+  <a class="btn btn2" href="https://wa.me/525500000000" style="margin-left:10px">WhatsApp</a>
+</section>
+
+<section class="section" id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <p class="sub">Precios justos, sin sorpresas. Todo con garantía.</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600"><div><h3>Servicio Premium</h3><p>El favorito de nuestros clientes. Rápido, limpio y garantizado.</p><div class="precio">$199 MXN</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600"><div><h3>Servicio Estándar</h3><p>Ideal para el día a día. Buena calidad al mejor precio.</p><div class="precio">$149 MXN</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=600"><div><h3>Servicio Express</h3><p>¿Tienes prisa? Te atendemos en menos de 30 minutos.</p><div class="precio">$249 MXN</div></div></div>
+  </div>
+</section>
+
+<section class="section" id="nosotros">
+  <div class="nosotros">
+    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=800">
+    <div>
+      <h2 style="text-align:left">¿Por qué elegirnos?</h2>
+      <p style="margin:12px 0;color:#555;line-height:1.6">Somos un negocio local de Nezahualcóyotl con años de experiencia. Nuestro compromiso es que cada cliente salga feliz y regrese.</p>
+      <p>✅ +5 años de experiencia<br>✅ Garantía en todos los servicios<br>✅ Pago con efectivo y transferencia<br>✅ Atención personalizada</p>
+      <br><a class="btn" href="https://wa.me/525500000000">Cotizar Ahora</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <p class="sub">Opiniones reales de Neza</p>
+  <div class="grid">
+    <div class="testi">⭐⭐⭐⭐⭐<br><br><b>"Súper recomendado, me atendieron muy bien y rápido."</b><br><br>- María G. • Neza</div>
+    <div class="testi">⭐⭐⭐⭐⭐<br><br><b>"El mejor precio de la zona y excelente calidad."</b><br><br>- Juan P. • Neza</div>
+    <div class="testi">⭐⭐⭐⭐⭐<br><br><b>"Ya soy cliente frecuente, nunca me fallan."</b><br><br>- Ana L. • Neza</div>
+  </div>
+</section>
+
+<section class="section" id="contacto">
+  <div class="contacto">
+    <h2>¿Listo para pedir?</h2>
+    <p style="margin:10px 0;opacity:.8">Escríbenos y te respondemos en menos de 5 minutos.</p>
+    <p>📍 Av. Principal #123, Nezahualcóyotl, Edo. Mex.<br>🕒 Lun - Sáb: 10am - 8pm | Dom: 11am - 4pm<br>📲 WhatsApp: 55 0000 0000</p>
+    <br>
+    <form onsubmit="alert('¡Gracias! Te contactaremos pronto.');return false;">
+      <input placeholder="Tu nombre" required>
+      <input placeholder="Tu WhatsApp" required>
+      <textarea placeholder="¿Qué necesitas?"></textarea>
+      <button class="btn" style="width:100%;border:none;cursor:pointer">Enviar Mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 MI NEGOCIO • Nezahualcóyotl • Todos los derechos reservados</footer>
+<a class="whats" href="https://wa.me/525500000000">💬</a>
+
+</body>
+</html>
